@@ -1,0 +1,122 @@
+[
+  {
+    "index": 0,
+    "name": "boot",
+    "fileOffsetHex": "0x600",
+    "size": 16384,
+    "flashAddrHex": "0x00000000",
+    "file": "00_boot.bin"
+  },
+  {
+    "index": 1,
+    "name": "program",
+    "fileOffsetHex": "0x4600",
+    "size": 5079040,
+    "flashAddrHex": "0x00010000",
+    "file": "01_program.bin"
+  },
+  {
+    "index": 2,
+    "name": "storage",
+    "fileOffsetHex": "0x4dc600",
+    "size": 0,
+    "flashAddrHex": "0x00600000",
+    "file": null
+  },
+  {
+    "index": 3,
+    "name": "eep_ow_a",
+    "fileOffsetHex": "0x4dc600",
+    "size": 8192,
+    "flashAddrHex": "0x00600000",
+    "file": "03_eep_ow_a.bin"
+  },
+  {
+    "index": 4,
+    "name": "eep_ow_b",
+    "fileOffsetHex": "0x4de600",
+    "size": 8192,
+    "flashAddrHex": "0x00604000",
+    "file": "04_eep_ow_b.bin"
+  },
+  {
+    "index": 5,
+    "name": "eep_adj",
+    "fileOffsetHex": "0x4e0600",
+    "size": 12288,
+    "flashAddrHex": "0x00608000",
+    "file": "05_eep_adj.bin"
+  },
+  {
+    "index": 6,
+    "name": "eep_fix",
+    "fileOffsetHex": "0x4e3600",
+    "size": 20480,
+    "flashAddrHex": "0x0060b000",
+    "file": "06_eep_fix.bin"
+  },
+  {
+    "index": 7,
+    "name": "history",
+    "fileOffsetHex": "0x4e8600",
+    "size": 65536,
+    "flashAddrHex": "0x00610000",
+    "file": "07_history.bin"
+  },
+  {
+    "index": 8,
+    "name": "opedata",
+    "fileOffsetHex": "0x4f8600",
+    "size": 163840,
+    "flashAddrHex": "0x00620000",
+    "file": "08_opedata.bin"
+  },
+  {
+    "index": 9,
+    "name": "osdover",
+    "fileOffsetHex": "0x520600",
+    "size": 2359296,
+    "flashAddrHex": "0x00648000",
+    "file": "09_osdover.bin"
+  },
+  {
+    "index": 10,
+    "name": "osddata",
+    "fileOffsetHex": "0x760600",
+    "size": 2621440,
+    "flashAddrHex": "0x00888000",
+    "file": "10_osddata.bin"
+  },
+  {
+    "index": 11,
+    "name": "ninsho_fc1",
+    "fileOffsetHex": "0x9e0600",
+    "size": 16384,
+    "flashAddrHex": "0x01234000",
+    "file": "11_ninsho_fc1.bin"
+  },
+  {
+    "index": 12,
+    "name": "ninsho_fc2",
+    "fileOffsetHex": "0x9e4600",
+    "size": 114688,
+    "flashAddrHex": "0x01238000",
+    "file": "12_ninsho_fc2.bin"
+  },
+  {
+    "index": 13,
+    "name": "frame_pack",
+    "fileOffsetHex": "0xa00600",
+    "size": 327680,
+    "flashAddrHex": "0x01254000",
+    "file": "13_frame_pack.bin"
+  },
+  {
+    "index": 14,
+    "name": "avchd_info",
+    "fileOffsetHex": "0xa50600",
+    "size": 10240,
+    "flashAddrHex": "0x012a4000",
+    "file": "14_avchd_info.bin"
+  }
+]
